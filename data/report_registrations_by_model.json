@@ -6,31 +6,31 @@
       "https://api.data.gov.my/data-catalogue?id=registrations_type_fuel (national totals, official)",
       "https://data.gov.my/data-catalogue/registration_transactions_car (underlying JPJ data)"
     ],
-    "data_as_of": "2023-11..2026-10",
+    "data_as_of": "2023-11..2026-11",
     "caveat": "Per-model figures come from paultan.org car-sales-data, which aggregates the official JPJ per-transaction dataset. 'rank' and 'share_pct' are within the vehicle's fuel class (EV or Hybrid incl PHEV) for the all-time period. 'registered_basis' is paultan_exact when a single catalog model maps to paultan rows, paultan_family_shared when several catalog entries share one paultan family row (each reports the family total; see registered_note), and paultan_no_records when the model has no records at all."
   },
   "national_official": {
-    "ev_cars": 141741,
-    "hybrid_cars": 219128,
-    "all_cars": 16109563
+    "ev_cars": 145539,
+    "hybrid_cars": 224867,
+    "all_cars": 16181212
   },
-  "latest_month": "2026-10-01",
+  "latest_month": "2026-11-01",
   "latest_month_registrations": {
-    "ev_cars": 4592,
-    "hybrid_cars": 5023,
-    "all_cars": 75114
+    "ev_cars": 3798,
+    "hybrid_cars": 5739,
+    "all_cars": 71649
   },
   "paultan_raw_totals": {
-    "EV": 141738,
-    "Hybrid": 219117
+    "EV": 145539,
+    "Hybrid": 224867
   },
   "catalog_covered": {
-    "ev": 135404,
-    "hybrid": 180385
+    "ev": 139186,
+    "hybrid": 185774
   },
   "coverage_of_national": {
-    "ev": "95.5%",
-    "hybrid": "82.3%"
+    "ev": "95.6%",
+    "hybrid": "82.6%"
   },
   "models": [
     {
@@ -43,9 +43,9 @@
       "paultan_keys": [
         "EV|Proton|e.MAS 5"
       ],
-      "units": 22802,
+      "units": 24406,
       "rank": 1,
-      "share_pct": 16.09,
+      "share_pct": 16.77,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 8
@@ -60,9 +60,9 @@
       "paultan_keys": [
         "EV|BYD|Atto 3"
       ],
-      "units": 13624,
+      "units": 13758,
       "rank": 3,
-      "share_pct": 9.61,
+      "share_pct": 9.45,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -77,9 +77,9 @@
       "paultan_keys": [
         "EV|BYD|Seal"
       ],
-      "units": 4250,
+      "units": 4255,
       "rank": 8,
-      "share_pct": 3.0,
+      "share_pct": 2.92,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -94,9 +94,9 @@
       "paultan_keys": [
         "EV|Tesla|Model 3"
       ],
-      "units": 9724,
+      "units": 9808,
       "rank": 4,
-      "share_pct": 6.86,
+      "share_pct": 6.74,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -111,9 +111,9 @@
       "paultan_keys": [
         "EV|Tesla|Model Y"
       ],
-      "units": 9365,
+      "units": 9578,
       "rank": 5,
-      "share_pct": 6.61,
+      "share_pct": 6.58,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -128,9 +128,9 @@
       "paultan_keys": [
         "EV|Xpeng|G6"
       ],
-      "units": 2041,
+      "units": 2046,
       "rank": 16,
-      "share_pct": 1.44,
+      "share_pct": 1.41,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -145,9 +145,9 @@
       "paultan_keys": [
         "EV|Volvo|EX30"
       ],
-      "units": 629,
-      "rank": 38,
-      "share_pct": 0.44,
+      "units": 651,
+      "rank": 39,
+      "share_pct": 0.45,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -162,9 +162,9 @@
       "paultan_keys": [
         "EV|MG|MG4"
       ],
-      "units": 1284,
+      "units": 1285,
       "rank": 25,
-      "share_pct": 0.91,
+      "share_pct": 0.88,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -197,9 +197,9 @@
       "paultan_keys": [
         "EV|Great Wall|Ora"
       ],
-      "units": 2018,
+      "units": 2028,
       "rank": 17,
-      "share_pct": 1.42,
+      "share_pct": 1.39,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -214,9 +214,9 @@
       "paultan_keys": [
         "EV|Chery|Omoda 5"
       ],
-      "units": 1320,
-      "rank": 23,
-      "share_pct": 0.93,
+      "units": 1327,
+      "rank": 24,
+      "share_pct": 0.91,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -231,9 +231,9 @@
       "paultan_keys": [
         "EV|Smart|Brabus"
       ],
-      "units": 1424,
+      "units": 1436,
       "rank": 21,
-      "share_pct": 1.0,
+      "share_pct": 0.99,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Smart Brabus (also covers smart #1)",
       "popularity_rating": 4
@@ -248,9 +248,9 @@
       "paultan_keys": [
         "Hybrid|Toyota|Corolla Cross"
       ],
-      "units": 33258,
+      "units": 33956,
       "rank": 1,
-      "share_pct": 15.18,
+      "share_pct": 15.1,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 9
@@ -265,9 +265,9 @@
       "paultan_keys": [
         "Hybrid|Toyota|Camry"
       ],
-      "units": 10219,
+      "units": 10239,
       "rank": 7,
-      "share_pct": 4.66,
+      "share_pct": 4.55,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -282,12 +282,12 @@
       "paultan_keys": [
         "Hybrid|Honda|HR-V"
       ],
-      "units": 15926,
+      "units": 16071,
       "rank": 2,
-      "share_pct": 7.27,
+      "share_pct": 7.15,
       "registered_basis": "paultan_exact",
       "registered_note": null,
-      "popularity_rating": 7
+      "popularity_rating": 8
     },
     {
       "id": "honda-civic-ehev",
@@ -299,9 +299,9 @@
       "paultan_keys": [
         "Hybrid|Honda|Civic"
       ],
-      "units": 7367,
-      "rank": 11,
-      "share_pct": 3.36,
+      "units": 7403,
+      "rank": 12,
+      "share_pct": 3.29,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -316,9 +316,9 @@
       "paultan_keys": [
         "EV|TQ Wuling|Bingo"
       ],
-      "units": 788,
-      "rank": 34,
-      "share_pct": 0.56,
+      "units": 870,
+      "rank": 33,
+      "share_pct": 0.6,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -333,9 +333,9 @@
       "paultan_keys": [
         "EV|Perodua|QV-E"
       ],
-      "units": 549,
-      "rank": 43,
-      "share_pct": 0.39,
+      "units": 779,
+      "rank": 35,
+      "share_pct": 0.54,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -367,9 +367,9 @@
       "paultan_keys": [
         "EV|BYD|Atto 2"
       ],
-      "units": 2798,
+      "units": 2799,
       "rank": 12,
-      "share_pct": 1.97,
+      "share_pct": 1.92,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -384,9 +384,9 @@
       "paultan_keys": [
         "EV|BYD|Seal 6"
       ],
-      "units": 2717,
+      "units": 2754,
       "rank": 13,
-      "share_pct": 1.92,
+      "share_pct": 1.89,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -402,9 +402,9 @@
         "EV|Dong Feng|Box E3",
         "EV|Dong Feng|Box E2"
       ],
-      "units": 570,
-      "rank": 40,
-      "share_pct": 0.4,
+      "units": 572,
+      "rank": 41,
+      "share_pct": 0.39,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -419,9 +419,9 @@
       "paultan_keys": [
         "EV|Proton|e.MAS 7"
       ],
-      "units": 13761,
+      "units": 14189,
       "rank": 2,
-      "share_pct": 9.71,
+      "share_pct": 9.75,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -453,9 +453,9 @@
       "paultan_keys": [
         "EV|Leapmotor|B10"
       ],
-      "units": 1056,
+      "units": 1108,
       "rank": 27,
-      "share_pct": 0.75,
+      "share_pct": 0.76,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -470,9 +470,9 @@
       "paultan_keys": [
         "EV|Dong Feng|Vigo"
       ],
-      "units": 50,
-      "rank": 79,
-      "share_pct": 0.04,
+      "units": 71,
+      "rank": 73,
+      "share_pct": 0.05,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 1
@@ -487,9 +487,9 @@
       "paultan_keys": [
         "EV|BYD|M6"
       ],
-      "units": 2881,
+      "units": 2927,
       "rank": 10,
-      "share_pct": 2.03,
+      "share_pct": 2.01,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -504,9 +504,9 @@
       "paultan_keys": [
         "EV|MG|S5"
       ],
-      "units": 810,
-      "rank": 33,
-      "share_pct": 0.57,
+      "units": 852,
+      "rank": 34,
+      "share_pct": 0.59,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -521,9 +521,9 @@
       "paultan_keys": [
         "EV|iCaur|iCaur 03"
       ],
-      "units": 2333,
+      "units": 2394,
       "rank": 15,
-      "share_pct": 1.65,
+      "share_pct": 1.64,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -538,9 +538,9 @@
       "paultan_keys": [
         "EV|Neta|X"
       ],
-      "units": 178,
+      "units": 180,
       "rank": 62,
-      "share_pct": 0.13,
+      "share_pct": 0.12,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -555,9 +555,9 @@
       "paultan_keys": [
         "EV|Leapmotor|C10"
       ],
-      "units": 1321,
+      "units": 1384,
       "rank": 22,
-      "share_pct": 0.93,
+      "share_pct": 0.95,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -572,9 +572,9 @@
       "paultan_keys": [
         "EV|iCaur|iCaur V23"
       ],
-      "units": 2509,
+      "units": 2628,
       "rank": 14,
-      "share_pct": 1.77,
+      "share_pct": 1.81,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -589,8 +589,8 @@
       "paultan_keys": [
         "EV|Honda|e:N1"
       ],
-      "units": 298,
-      "rank": 50,
+      "units": 299,
+      "rank": 51,
       "share_pct": 0.21,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -606,9 +606,9 @@
       "paultan_keys": [
         "EV|Zeekr|X"
       ],
-      "units": 336,
-      "rank": 49,
-      "share_pct": 0.24,
+      "units": 361,
+      "rank": 48,
+      "share_pct": 0.25,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -623,9 +623,9 @@
       "paultan_keys": [
         "EV|BYD|Sealion"
       ],
-      "units": 6794,
+      "units": 6892,
       "rank": 6,
-      "share_pct": 4.79,
+      "share_pct": 4.74,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -641,7 +641,7 @@
         "EV|Renault|Zoe"
       ],
       "units": 66,
-      "rank": 73,
+      "rank": 74,
       "share_pct": 0.05,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -674,9 +674,9 @@
       "paultan_keys": [
         "EV|Smart|Brabus"
       ],
-      "units": 1424,
+      "units": 1436,
       "rank": 21,
-      "share_pct": 1.0,
+      "share_pct": 0.99,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Smart Brabus (also covers smart #3)",
       "popularity_rating": 4
@@ -691,7 +691,7 @@
       "paultan_keys": [
         "EV|Dong Feng|007"
       ],
-      "units": 34,
+      "units": 36,
       "rank": 85,
       "share_pct": 0.02,
       "registered_basis": "paultan_exact",
@@ -708,9 +708,9 @@
       "paultan_keys": [
         "EV|Zeekr|7X"
       ],
-      "units": 4575,
+      "units": 4727,
       "rank": 7,
-      "share_pct": 3.23,
+      "share_pct": 3.25,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -740,9 +740,9 @@
       "paultan_keys": [
         "EV|Mini|Cooper"
       ],
-      "units": 1249,
+      "units": 1256,
       "rank": 26,
-      "share_pct": 0.88,
+      "share_pct": 0.86,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -789,8 +789,8 @@
       "paultan_keys": [
         "EV|Mini|Aceman"
       ],
-      "units": 479,
-      "rank": 46,
+      "units": 490,
+      "rank": 45,
       "share_pct": 0.34,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -806,8 +806,8 @@
       "paultan_keys": [
         "EV|Toyota|bZ4X"
       ],
-      "units": 61,
-      "rank": 75,
+      "units": 62,
+      "rank": 76,
       "share_pct": 0.04,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -841,7 +841,7 @@
         "EV|Maxus|eTerron 9"
       ],
       "units": 4,
-      "rank": 113,
+      "rank": 114,
       "share_pct": 0.0,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -858,9 +858,9 @@
         "EV|Volvo|C40",
         "EV|Volvo|EC40"
       ],
-      "units": 824,
-      "rank": 33,
-      "share_pct": 0.58,
+      "units": 828,
+      "rank": 35,
+      "share_pct": 0.57,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -875,9 +875,9 @@
       "paultan_keys": [
         "EV|BMW|iX1"
       ],
-      "units": 1320,
+      "units": 1342,
       "rank": 23,
-      "share_pct": 0.93,
+      "share_pct": 0.92,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -892,9 +892,9 @@
       "paultan_keys": [
         "EV|BMW|iX1"
       ],
-      "units": 1320,
+      "units": 1342,
       "rank": 23,
-      "share_pct": 0.93,
+      "share_pct": 0.92,
       "registered_basis": "paultan_family_shared",
       "registered_note": "BMW iX1 (same family as BMW iX1)",
       "popularity_rating": 4
@@ -910,8 +910,8 @@
         "EV|Mini|Countryman"
       ],
       "units": 573,
-      "rank": 39,
-      "share_pct": 0.4,
+      "rank": 40,
+      "share_pct": 0.39,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -928,7 +928,7 @@
       ],
       "units": 79,
       "rank": 71,
-      "share_pct": 0.06,
+      "share_pct": 0.05,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 1
@@ -943,9 +943,9 @@
       "paultan_keys": [
         "EV|Xpeng|X9"
       ],
-      "units": 1036,
+      "units": 1045,
       "rank": 28,
-      "share_pct": 0.73,
+      "share_pct": 0.72,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -960,9 +960,9 @@
       "paultan_keys": [
         "EV|BMW|iX2"
       ],
-      "units": 938,
+      "units": 941,
       "rank": 32,
-      "share_pct": 0.66,
+      "share_pct": 0.65,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -977,9 +977,9 @@
       "paultan_keys": [
         "EV|BMW|i4"
       ],
-      "units": 947,
+      "units": 948,
       "rank": 31,
-      "share_pct": 0.67,
+      "share_pct": 0.65,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -996,7 +996,7 @@
       ],
       "units": 497,
       "rank": 44,
-      "share_pct": 0.35,
+      "share_pct": 0.34,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -1011,9 +1011,9 @@
       "paultan_keys": [
         "EV|Denza|D9"
       ],
-      "units": 1579,
+      "units": 1623,
       "rank": 19,
-      "share_pct": 1.11,
+      "share_pct": 1.12,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -1028,9 +1028,9 @@
       "paultan_keys": [
         "EV|Zeekr|009"
       ],
-      "units": 1456,
+      "units": 1485,
       "rank": 20,
-      "share_pct": 1.03,
+      "share_pct": 1.02,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -1045,9 +1045,9 @@
       "paultan_keys": [
         "EV|MG|Cyberster"
       ],
-      "units": 150,
+      "units": 151,
       "rank": 65,
-      "share_pct": 0.11,
+      "share_pct": 0.1,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -1062,8 +1062,8 @@
       "paultan_keys": [
         "EV|Volvo|ES90"
       ],
-      "units": 116,
-      "rank": 68,
+      "units": 123,
+      "rank": 67,
       "share_pct": 0.08,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1080,7 +1080,7 @@
         "EV|Kia|EV9"
       ],
       "units": 61,
-      "rank": 75,
+      "rank": 77,
       "share_pct": 0.04,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1096,9 +1096,9 @@
       "paultan_keys": [
         "EV|Denza|Z9GT"
       ],
-      "units": 106,
-      "rank": 70,
-      "share_pct": 0.07,
+      "units": 118,
+      "rank": 69,
+      "share_pct": 0.08,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -1113,9 +1113,9 @@
       "paultan_keys": [
         "EV|BMW|i5"
       ],
-      "units": 1012,
+      "units": 1020,
       "rank": 29,
-      "share_pct": 0.71,
+      "share_pct": 0.7,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -1130,9 +1130,9 @@
       "paultan_keys": [
         "EV|BMW|iX3"
       ],
-      "units": 557,
-      "rank": 41,
-      "share_pct": 0.39,
+      "units": 558,
+      "rank": 42,
+      "share_pct": 0.38,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -1148,8 +1148,8 @@
         "EV|Mercedes Benz|EQE"
       ],
       "units": 717,
-      "rank": 36,
-      "share_pct": 0.51,
+      "rank": 37,
+      "share_pct": 0.49,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -1165,8 +1165,8 @@
         "EV|Mercedes Benz|EQE"
       ],
       "units": 717,
-      "rank": 36,
-      "share_pct": 0.51,
+      "rank": 37,
+      "share_pct": 0.49,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz EQE (same family as EQE/AMG EQE)",
       "popularity_rating": 3
@@ -1181,9 +1181,9 @@
       "paultan_keys": [
         "EV|BMW|iX"
       ],
-      "units": 2918,
+      "units": 2931,
       "rank": 9,
-      "share_pct": 2.06,
+      "share_pct": 2.01,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -1215,9 +1215,9 @@
       "paultan_keys": [
         "EV|BMW|i4"
       ],
-      "units": 947,
+      "units": 948,
       "rank": 31,
-      "share_pct": 0.67,
+      "share_pct": 0.65,
       "registered_basis": "paultan_family_shared",
       "registered_note": "BMW i4 (same family as BMW i4)",
       "popularity_rating": 3
@@ -1232,7 +1232,7 @@
       "paultan_keys": [
         "EV|Volvo|EX90"
       ],
-      "units": 151,
+      "units": 155,
       "rank": 64,
       "share_pct": 0.11,
       "registered_basis": "paultan_exact",
@@ -1250,8 +1250,8 @@
         "EV|Hyundai|Ioniq 5"
       ],
       "units": 348,
-      "rank": 48,
-      "share_pct": 0.25,
+      "rank": 49,
+      "share_pct": 0.24,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Hyundai Ioniq 5 (paultan counts the Ioniq 5 and 5 N together)",
       "popularity_rating": 2
@@ -1268,7 +1268,7 @@
       ],
       "units": 222,
       "rank": 57,
-      "share_pct": 0.16,
+      "share_pct": 0.15,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Hyundai Ioniq 6 (paultan counts the Ioniq 6 and 6 N together)",
       "popularity_rating": 2
@@ -1300,8 +1300,8 @@
       "paultan_keys": [
         "EV|Lotus|Emeya"
       ],
-      "units": 55,
-      "rank": 78,
+      "units": 56,
+      "rank": 79,
       "share_pct": 0.04,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1351,7 +1351,7 @@
       "paultan_keys": [
         "EV|Lotus|Eletre"
       ],
-      "units": 298,
+      "units": 301,
       "rank": 50,
       "share_pct": 0.21,
       "registered_basis": "paultan_exact",
@@ -1368,8 +1368,8 @@
       "paultan_keys": [
         "EV|Porsche|Macan"
       ],
-      "units": 485,
-      "rank": 45,
+      "units": 489,
+      "rank": 46,
       "share_pct": 0.34,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1386,8 +1386,8 @@
         "EV|Mercedes Benz|EQS"
       ],
       "units": 654,
-      "rank": 37,
-      "share_pct": 0.46,
+      "rank": 38,
+      "share_pct": 0.45,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz EQS (same family as EQS/AMG EQS)",
       "popularity_rating": 3
@@ -1403,8 +1403,8 @@
         "EV|Mercedes Benz|EQS"
       ],
       "units": 654,
-      "rank": 37,
-      "share_pct": 0.46,
+      "rank": 38,
+      "share_pct": 0.45,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -1420,8 +1420,8 @@
         "EV|Mercedes Benz|EQE"
       ],
       "units": 717,
-      "rank": 36,
-      "share_pct": 0.51,
+      "rank": 37,
+      "share_pct": 0.49,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz EQE (same family as EQE/EQE SUV)",
       "popularity_rating": 3
@@ -1438,7 +1438,7 @@
       ],
       "units": 966,
       "rank": 30,
-      "share_pct": 0.68,
+      "share_pct": 0.66,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -1454,8 +1454,8 @@
         "EV|Mercedes Benz|EQS"
       ],
       "units": 654,
-      "rank": 37,
-      "share_pct": 0.46,
+      "rank": 38,
+      "share_pct": 0.45,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz EQS (same family as EQS/EQS SUV)",
       "popularity_rating": 3
@@ -1470,7 +1470,7 @@
       "paultan_keys": [
         "EV|Mercedes Benz|G-Class"
       ],
-      "units": 19,
+      "units": 20,
       "rank": 90,
       "share_pct": 0.01,
       "registered_basis": "paultan_exact",
@@ -1521,9 +1521,9 @@
       "paultan_keys": [
         "Hybrid|Toyota|Vios"
       ],
-      "units": 4867,
-      "rank": 15,
-      "share_pct": 2.22,
+      "units": 5612,
+      "rank": 14,
+      "share_pct": 2.5,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -1538,9 +1538,9 @@
       "paultan_keys": [
         "Hybrid|Proton|e.MAS 7 PHEV"
       ],
-      "units": 6957,
-      "rank": 12,
-      "share_pct": 3.17,
+      "units": 7830,
+      "rank": 9,
+      "share_pct": 3.48,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -1555,12 +1555,12 @@
       "paultan_keys": [
         "Hybrid|Toyota|Yaris Cross"
       ],
-      "units": 3910,
+      "units": 4482,
       "rank": 18,
-      "share_pct": 1.78,
+      "share_pct": 1.99,
       "registered_basis": "paultan_exact",
       "registered_note": null,
-      "popularity_rating": 5
+      "popularity_rating": 6
     },
     {
       "id": "honda-city",
@@ -1572,9 +1572,9 @@
       "paultan_keys": [
         "Hybrid|Honda|City"
       ],
-      "units": 15383,
+      "units": 15541,
       "rank": 3,
-      "share_pct": 7.02,
+      "share_pct": 6.91,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -1589,9 +1589,9 @@
       "paultan_keys": [
         "Hybrid|Honda|City"
       ],
-      "units": 15383,
+      "units": 15541,
       "rank": 3,
-      "share_pct": 7.02,
+      "share_pct": 6.91,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Honda City (same family as City)",
       "popularity_rating": 7
@@ -1606,7 +1606,7 @@
       "paultan_keys": [
         "Hybrid|Nissan|Kicks"
       ],
-      "units": 1715,
+      "units": 1749,
       "rank": 29,
       "share_pct": 0.78,
       "registered_basis": "paultan_exact",
@@ -1670,9 +1670,9 @@
       "paultan_keys": [
         "Hybrid|Great Wall|Haval H6"
       ],
-      "units": 8452,
+      "units": 8842,
       "rank": 8,
-      "share_pct": 3.86,
+      "share_pct": 3.93,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -1687,9 +1687,9 @@
       "paultan_keys": [
         "Hybrid|Nissan|Serena"
       ],
-      "units": 14886,
+      "units": 15019,
       "rank": 4,
-      "share_pct": 6.79,
+      "share_pct": 6.68,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -1721,9 +1721,9 @@
       "paultan_keys": [
         "Hybrid|Honda|CR-V"
       ],
-      "units": 6220,
+      "units": 6451,
       "rank": 13,
-      "share_pct": 2.84,
+      "share_pct": 2.87,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -1738,9 +1738,9 @@
       "paultan_keys": [
         "Hybrid|Volkswagen|Golf"
       ],
-      "units": 155,
+      "units": 180,
       "rank": 51,
-      "share_pct": 0.07,
+      "share_pct": 0.08,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -1755,9 +1755,9 @@
       "paultan_keys": [
         "Hybrid|Volkswagen|Tayron"
       ],
-      "units": 155,
-      "rank": 51,
-      "share_pct": 0.07,
+      "units": 181,
+      "rank": 50,
+      "share_pct": 0.08,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -1772,8 +1772,8 @@
       "paultan_keys": [
         "Hybrid|Hyundai|Tucson"
       ],
-      "units": 133,
-      "rank": 54,
+      "units": 136,
+      "rank": 56,
       "share_pct": 0.06,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1789,7 +1789,7 @@
       "paultan_keys": [
         "Hybrid|Toyota|Innova Zenix"
       ],
-      "units": 373,
+      "units": 383,
       "rank": 41,
       "share_pct": 0.17,
       "registered_basis": "paultan_exact",
@@ -1806,7 +1806,7 @@
       "paultan_keys": [
         "Hybrid|Hyundai|Santa Fe"
       ],
-      "units": 317,
+      "units": 321,
       "rank": 43,
       "share_pct": 0.14,
       "registered_basis": "paultan_exact",
@@ -1823,8 +1823,8 @@
       "paultan_keys": [
         "Hybrid|Lexus|LBX"
       ],
-      "units": 737,
-      "rank": 36,
+      "units": 759,
+      "rank": 37,
       "share_pct": 0.34,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1841,7 +1841,7 @@
         "Hybrid|Mazda|CX-60"
       ],
       "units": 19,
-      "rank": 74,
+      "rank": 75,
       "share_pct": 0.01,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1857,8 +1857,8 @@
       "paultan_keys": [
         "Hybrid|Great Wall|Tank 300"
       ],
-      "units": 45,
-      "rank": 65,
+      "units": 53,
+      "rank": 66,
       "share_pct": 0.02,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -1874,9 +1874,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|A-Class"
       ],
-      "units": 805,
-      "rank": 34,
-      "share_pct": 0.37,
+      "units": 810,
+      "rank": 35,
+      "share_pct": 0.36,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -1891,9 +1891,9 @@
       "paultan_keys": [
         "Hybrid|Volvo|XC40"
       ],
-      "units": 1895,
+      "units": 1896,
       "rank": 26,
-      "share_pct": 0.86,
+      "share_pct": 0.84,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -1908,9 +1908,9 @@
       "paultan_keys": [
         "Hybrid|Great Wall|Wey G9"
       ],
-      "units": 2122,
-      "rank": 23,
-      "share_pct": 0.97,
+      "units": 2301,
+      "rank": 22,
+      "share_pct": 1.02,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -1925,9 +1925,9 @@
       "paultan_keys": [
         "Hybrid|Honda|Prelude"
       ],
-      "units": 50,
-      "rank": 63,
-      "share_pct": 0.02,
+      "units": 59,
+      "rank": 65,
+      "share_pct": 0.03,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 1
@@ -1942,9 +1942,9 @@
       "paultan_keys": [
         "Hybrid|Toyota|Harrier"
       ],
-      "units": 160,
-      "rank": 50,
-      "share_pct": 0.07,
+      "units": 173,
+      "rank": 52,
+      "share_pct": 0.08,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -1959,9 +1959,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|C-Class"
       ],
-      "units": 12302,
+      "units": 12373,
       "rank": 5,
-      "share_pct": 5.61,
+      "share_pct": 5.5,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 7
@@ -1991,9 +1991,9 @@
       "paultan_keys": [
         "Hybrid|BMW|X3"
       ],
-      "units": 896,
+      "units": 949,
       "rank": 33,
-      "share_pct": 0.41,
+      "share_pct": 0.42,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -2008,8 +2008,8 @@
       "paultan_keys": [
         "Hybrid|GAC|M8"
       ],
-      "units": 62,
-      "rank": 61,
+      "units": 63,
+      "rank": 64,
       "share_pct": 0.03,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2025,7 +2025,7 @@
       "paultan_keys": [
         "Hybrid|Great Wall|Tank 500"
       ],
-      "units": 292,
+      "units": 298,
       "rank": 44,
       "share_pct": 0.13,
       "registered_basis": "paultan_exact",
@@ -2042,9 +2042,9 @@
       "paultan_keys": [
         "Hybrid|Volvo|XC60"
       ],
-      "units": 4496,
+      "units": 4532,
       "rank": 17,
-      "share_pct": 2.05,
+      "share_pct": 2.02,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -2059,9 +2059,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLC"
       ],
-      "units": 5016,
-      "rank": 14,
-      "share_pct": 2.29,
+      "units": 5052,
+      "rank": 15,
+      "share_pct": 2.25,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -2076,9 +2076,9 @@
       "paultan_keys": [
         "Hybrid|BMW|5 Series"
       ],
-      "units": 614,
-      "rank": 38,
-      "share_pct": 0.28,
+      "units": 663,
+      "rank": 39,
+      "share_pct": 0.29,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -2093,9 +2093,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|A-Class"
       ],
-      "units": 805,
-      "rank": 34,
-      "share_pct": 0.37,
+      "units": 810,
+      "rank": 35,
+      "share_pct": 0.36,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz A-Class (same family as A-Class Sedan)",
       "popularity_rating": 3
@@ -2110,9 +2110,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLA"
       ],
-      "units": 785,
-      "rank": 35,
-      "share_pct": 0.36,
+      "units": 798,
+      "rank": 36,
+      "share_pct": 0.35,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
@@ -2127,9 +2127,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|E-Class"
       ],
-      "units": 7653,
+      "units": 7695,
       "rank": 10,
-      "share_pct": 3.49,
+      "share_pct": 3.42,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 6
@@ -2144,8 +2144,8 @@
       "paultan_keys": [
         "Hybrid|Lexus|NX"
       ],
-      "units": 174,
-      "rank": 48,
+      "units": 186,
+      "rank": 49,
       "share_pct": 0.08,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2161,8 +2161,8 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLB"
       ],
-      "units": 81,
-      "rank": 58,
+      "units": 84,
+      "rank": 60,
       "share_pct": 0.04,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2178,9 +2178,9 @@
       "paultan_keys": [
         "Hybrid|Volvo|XC90"
       ],
-      "units": 2261,
-      "rank": 22,
-      "share_pct": 1.03,
+      "units": 2278,
+      "rank": 23,
+      "share_pct": 1.01,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -2195,9 +2195,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLC"
       ],
-      "units": 5016,
-      "rank": 14,
-      "share_pct": 2.29,
+      "units": 5052,
+      "rank": 15,
+      "share_pct": 2.25,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz GLC (same family as GLC/AMG GLC Coupe)",
       "popularity_rating": 6
@@ -2227,9 +2227,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|C-Class"
       ],
-      "units": 12302,
+      "units": 12373,
       "rank": 5,
-      "share_pct": 5.61,
+      "share_pct": 5.5,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz C-Class (same family as C-Class)",
       "popularity_rating": 7
@@ -2244,8 +2244,8 @@
       "paultan_keys": [
         "Hybrid|Denza|B8"
       ],
-      "units": 14,
-      "rank": 80,
+      "units": 15,
+      "rank": 81,
       "share_pct": 0.01,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2261,9 +2261,9 @@
       "paultan_keys": [
         "Hybrid|Audi|Q7"
       ],
-      "units": 171,
-      "rank": 49,
-      "share_pct": 0.08,
+      "units": 211,
+      "rank": 48,
+      "share_pct": 0.09,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -2279,7 +2279,7 @@
         "Hybrid|BMW|X5"
       ],
       "units": 1,
-      "rank": 130,
+      "rank": 134,
       "share_pct": 0.0,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2295,7 +2295,7 @@
       "paultan_keys": [
         "Hybrid|Lexus|RX"
       ],
-      "units": 1363,
+      "units": 1393,
       "rank": 32,
       "share_pct": 0.62,
       "registered_basis": "paultan_exact",
@@ -2312,9 +2312,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLE"
       ],
-      "units": 2068,
+      "units": 2078,
       "rank": 24,
-      "share_pct": 0.94,
+      "share_pct": 0.92,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -2329,9 +2329,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLC"
       ],
-      "units": 5016,
-      "rank": 14,
-      "share_pct": 2.29,
+      "units": 5052,
+      "rank": 15,
+      "share_pct": 2.25,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz GLC (same family as GLC/GLC Coupe)",
       "popularity_rating": 6
@@ -2347,7 +2347,7 @@
         "Hybrid|Mercedes Benz|CLE"
       ],
       "units": 39,
-      "rank": 66,
+      "rank": 68,
       "share_pct": 0.02,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2363,8 +2363,8 @@
       "paultan_keys": [
         "Hybrid|Toyota|Vellfire"
       ],
-      "units": 106,
-      "rank": 56,
+      "units": 119,
+      "rank": 57,
       "share_pct": 0.05,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2381,7 +2381,7 @@
         "Hybrid|BMW|X7"
       ],
       "units": 1,
-      "rank": 130,
+      "rank": 134,
       "share_pct": 0.0,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2397,8 +2397,8 @@
       "paultan_keys": [
         "Hybrid|BMW|7 Series"
       ],
-      "units": 732,
-      "rank": 37,
+      "units": 740,
+      "rank": 38,
       "share_pct": 0.33,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2415,7 +2415,7 @@
         "Hybrid|Mercedes Benz|CLE"
       ],
       "units": 39,
-      "rank": 66,
+      "rank": 68,
       "share_pct": 0.02,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz CLE (same family as CLE)",
@@ -2446,9 +2446,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|S-Class"
       ],
-      "units": 1705,
+      "units": 1706,
       "rank": 30,
-      "share_pct": 0.78,
+      "share_pct": 0.76,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -2463,7 +2463,7 @@
       "paultan_keys": [
         "Hybrid|Porsche|Cayenne"
       ],
-      "units": 273,
+      "units": 279,
       "rank": 46,
       "share_pct": 0.12,
       "registered_basis": "paultan_exact",
@@ -2480,9 +2480,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLE"
       ],
-      "units": 2068,
+      "units": 2078,
       "rank": 24,
-      "share_pct": 0.94,
+      "share_pct": 0.92,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz GLE (same family as GLE/AMG GLE)",
       "popularity_rating": 5
@@ -2512,9 +2512,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|GLE"
       ],
-      "units": 2068,
+      "units": 2078,
       "rank": 24,
-      "share_pct": 0.94,
+      "share_pct": 0.92,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz GLE (same family as GLE/AMG GLE Coupe)",
       "popularity_rating": 5
@@ -2544,8 +2544,8 @@
       "paultan_keys": [
         "Hybrid|Lexus|LM"
       ],
-      "units": 133,
-      "rank": 54,
+      "units": 144,
+      "rank": 55,
       "share_pct": 0.06,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2562,7 +2562,7 @@
         "Hybrid|Lexus|LX"
       ],
       "units": 2,
-      "rank": 113,
+      "rank": 117,
       "share_pct": 0.0,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2579,7 +2579,7 @@
         "Hybrid|Mercedes-Maybach|S-Class"
       ],
       "units": 16,
-      "rank": 79,
+      "rank": 80,
       "share_pct": 0.01,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2596,7 +2596,7 @@
         "Hybrid|Mercedes-Maybach|GLS"
       ],
       "units": 10,
-      "rank": 85,
+      "rank": 86,
       "share_pct": 0.0,
       "registered_basis": "paultan_exact",
       "registered_note": null,
@@ -2613,7 +2613,7 @@
         "Hybrid|Mercedes Benz|G-Class"
       ],
       "units": 96,
-      "rank": 57,
+      "rank": 58,
       "share_pct": 0.04,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz G-Class hybrid (same family as G-Class)",
@@ -2629,9 +2629,9 @@
       "paultan_keys": [
         "Hybrid|Mercedes Benz|S-Class"
       ],
-      "units": 1705,
+      "units": 1706,
       "rank": 30,
-      "share_pct": 0.78,
+      "share_pct": 0.76,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Mercedes Benz S-Class (same family as S-Class)",
       "popularity_rating": 4
@@ -2646,9 +2646,9 @@
       "paultan_keys": [
         "Hybrid|Omoda Jaecoo|Jaecoo J7"
       ],
-      "units": 2366,
-      "rank": 21,
-      "share_pct": 1.08,
+      "units": 2503,
+      "rank": 20,
+      "share_pct": 1.11,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 5
@@ -2749,9 +2749,9 @@
       "paultan_keys": [
         "EV|Porsche|Taycan"
       ],
-      "units": 1721,
+      "units": 1730,
       "rank": 18,
-      "share_pct": 1.21,
+      "share_pct": 1.19,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 4
@@ -2766,9 +2766,9 @@
       "paultan_keys": [
         "Hybrid|Lexus|ES"
       ],
-      "units": 24,
-      "rank": 71,
-      "share_pct": 0.01,
+      "units": 73,
+      "rank": 63,
+      "share_pct": 0.03,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 1
@@ -2813,9 +2813,9 @@
       "paultan_keys": [
         "EV|Omoda Jaecoo|Jaecoo J5"
       ],
-      "units": 122,
+      "units": 147,
       "rank": 66,
-      "share_pct": 0.09,
+      "share_pct": 0.1,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 2
@@ -2830,8 +2830,8 @@
       "paultan_keys": [
         "EV|Porsche|Cayenne"
       ],
-      "units": 4,
-      "rank": 113,
+      "units": 5,
+      "rank": 105,
       "share_pct": 0.0,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Porsche Cayenne EV (shared with Cayenne Coupe Electric)",
@@ -2847,8 +2847,8 @@
       "paultan_keys": [
         "EV|Porsche|Cayenne"
       ],
-      "units": 4,
-      "rank": 113,
+      "units": 5,
+      "rank": 105,
       "share_pct": 0.0,
       "registered_basis": "paultan_family_shared",
       "registered_note": "Porsche Cayenne EV (shared with Cayenne Electric)",
@@ -2881,9 +2881,9 @@
       "paultan_keys": [
         "Hybrid|Jetour|T2"
       ],
-      "units": 507,
-      "rank": 39,
-      "share_pct": 0.23,
+      "units": 911,
+      "rank": 34,
+      "share_pct": 0.41,
       "registered_basis": "paultan_exact",
       "registered_note": null,
       "popularity_rating": 3
