@@ -1,38 +1,4 @@
 month,rank,make,model,units,share_pct
-2023-11,1,BYD,Dolphin,264,16.94
-2023-11,2,Tesla,Model 3,205,13.16
-2023-11,3,BYD,Atto 3,198,12.71
-2023-11,4,BMW,iX,142,9.11
-2023-11,5,BMW,i7,88,5.65
-2023-11,6,BMW,iX1,86,5.52
-2023-11,7,BMW,i4,68,4.36
-2023-11,8,Great Wall,Ora,63,4.04
-2023-11,9,BMW,i5,61,3.92
-2023-11,10,Mini,Cooper,50,3.21
-2023-11,11,Weststar Maxus,T90,44,2.82
-2023-11,12,Smart,Brabus,42,2.7
-2023-11,13,Porsche,Taycan,39,2.5
-2023-11,14,Mercedes Benz,EQA,28,1.8
-2023-11,15,Mercedes Benz,EQS,28,1.8
-2023-11,16,Volvo,XC40,27,1.73
-2023-11,17,Mercedes Benz,EQC,19,1.22
-2023-11,18,Audi,Q8,18,1.16
-2023-11,19,Mercedes Benz,EQB,18,1.16
-2023-11,20,Volvo,C40,18,1.16
-2023-11,21,Mercedes Benz,EQE,15,0.96
-2023-11,22,Mazda,MX-30,8,0.51
-2023-11,23,Tesla,Model Y,7,0.45
-2023-11,24,BMW,iX3,5,0.32
-2023-11,25,Kia,Niro,5,0.32
-2023-11,26,Audi,E-tron,2,0.13
-2023-11,27,Chery,Omoda 5,2,0.13
-2023-11,28,Hyundai,Ioniq 6,2,0.13
-2023-11,29,Audi,RS e-tron GT,1,0.06
-2023-11,30,Kia,EV6,1,0.06
-2023-11,31,Kia,EV9,1,0.06
-2023-11,32,Lotus,Eletre,1,0.06
-2023-11,33,MG,ZS EV,1,0.06
-2023-11,34,Mercedes Benz,E-Class,1,0.06
 2023-12,1,Tesla,Model 3,1308,43.85
 2023-12,2,BYD,Dolphin,266,8.92
 2023-12,3,BMW,i7,205,6.87
