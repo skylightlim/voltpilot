@@ -3,8 +3,8 @@
   "errors": [],
   "warnings": 4
  },
- "started_at": "2026-12-14T09:53:56.510530+00:00",
- "finished_at": "2026-12-14T09:54:10.789758+00:00",
+ "started_at": "2026-12-15T15:57:23.536223+00:00",
+ "finished_at": "2026-12-15T15:57:37.104971+00:00",
  "succeeded": [
   "fuel",
   "registrations",
@@ -23,7 +23,7 @@
     "updated /home/runner/work/voltpilot/voltpilot/data/fuel.json",
     "Done. Cron: 0 6 * * * cd /home/runner/work/voltpilot/voltpilot && python3 scripts/update_fuel_prices.py"
    ],
-   "seconds": 3.11
+   "seconds": 3.29
   },
   {
    "source": "registrations",
@@ -35,7 +35,7 @@
     "",
     "Done. Cron: 0 7 * * * cd /home/runner/work/voltpilot/voltpilot && python3 scripts/update_vehicle_registrations.py"
    ],
-   "seconds": 8.35
+   "seconds": 7.37
   },
   {
    "source": "ev_stations",
@@ -46,7 +46,7 @@
     "OK: 852 frozen MY EV Hub points + 670 MEVnet-only sites",
     "    /home/runner/work/voltpilot/voltpilot/data/ev-stations.csv"
    ],
-   "seconds": 2.72
+   "seconds": 2.85
   },
   {
    "source": "ev_density",
@@ -56,7 +56,7 @@
    "output": [
     "wrote /home/runner/work/voltpilot/voltpilot/data/ev_station_density.json: 75 prefixes, 289 postcodes (8 fall back to prefix)"
    ],
-   "seconds": 0.08
+   "seconds": 0.05
   }
  ],
  "status": "ok"
