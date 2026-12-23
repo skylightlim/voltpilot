@@ -3,16 +3,15 @@
   "errors": [],
   "warnings": 4
  },
- "started_at": "2026-12-22T03:07:51.108620+00:00",
- "finished_at": "2026-12-22T03:08:56.183988+00:00",
+ "started_at": "2026-12-23T02:00:01.528853+00:00",
+ "finished_at": "2026-12-23T02:00:23.399209+00:00",
  "succeeded": [
   "fuel",
   "registrations",
+  "ev_stations",
   "ev_density"
  ],
- "failed": [
-  "ev_stations"
- ],
+ "failed": [],
  "results": [
   {
    "source": "fuel",
@@ -24,7 +23,7 @@
     "updated /home/runner/work/voltpilot/voltpilot/data/fuel.json",
     "Done. Cron: 0 6 * * * cd /home/runner/work/voltpilot/voltpilot && python3 scripts/update_fuel_prices.py"
    ],
-   "seconds": 29.09
+   "seconds": 7.75
   },
   {
    "source": "registrations",
@@ -36,19 +35,18 @@
     "",
     "Done. Cron: 0 7 * * * cd /home/runner/work/voltpilot/voltpilot && python3 scripts/update_vehicle_registrations.py"
    ],
-   "seconds": 29.56
+   "seconds": 11.85
   },
   {
    "source": "ev_stations",
    "script": "scraper/ev_stations.py",
-   "ok": false,
-   "error": "ValueError: MEVnet error: {'code': 499, 'message': 'Token Required', 'details': []}",
-   "traceback": [
-    "  File \"/home/runner/work/voltpilot/voltpilot/scraper/ev_stations.py\", line 165, in fetch_mevnet",
-    "    raise ValueError(f\"MEVnet error: {payload['error']}\")",
-    "ValueError: MEVnet error: {'code': 499, 'message': 'Token Required', 'details': []}"
+   "ok": true,
+   "exit_code": 0,
+   "output": [
+    "OK: 852 frozen MY EV Hub points + 670 MEVnet-only sites",
+    "    /home/runner/work/voltpilot/voltpilot/data/ev-stations.csv"
    ],
-   "seconds": 6.32
+   "seconds": 2.19
   },
   {
    "source": "ev_density",
@@ -58,7 +56,7 @@
    "output": [
     "wrote /home/runner/work/voltpilot/voltpilot/data/ev_station_density.json: 75 prefixes, 289 postcodes (8 fall back to prefix)"
    ],
-   "seconds": 0.08
+   "seconds": 0.06
   }
  ],
  "status": "ok"
