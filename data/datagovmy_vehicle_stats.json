@@ -3,7 +3,7 @@
   "dataset": "registrations_type_fuel",
   "frequency": "MONTHLY",
   "data_as_of": "2026-11-01",
-  "retrieved_at": "2027-01-01T02:31:43+00:00",
+  "retrieved_at": "2027-01-02T02:29:41+00:00",
   "note": "PHEV is merged into the hybrid total (JPJ does not publish a separate PHEV field).",
   "national_registered": {
     "ev_cars": 145539,
